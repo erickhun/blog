@@ -1,7 +1,7 @@
 +++
 categories = ["taiwan", "investment"]
 date = "2021-05-30T14:37:00+08:00"
-modified_date = 2026-02-11T22:10:21+08:00
+modified_date = 2026-12-02T22:10:21+08:00
 description = ""
 draft = false
 images = ["/img/investing-in-taiwan/management-fees-impact-graph.png"]
@@ -10,7 +10,7 @@ title = "How to invest in ETFs and Stocks from Taiwan"
 
 I've spent a tremendous amount of time investigating how to invest from Taiwan. Many expats asked me the questions, so I've decided to write down how I do it. I'll also write different alternative options you could explore. This article **will likely apply to Tax resident in Taiwan, non-US citizens** and talk about **long term investment** (15+ years horizon).
 
-Remember:  I'm not a financial advisor, and invite you to do more research or seek professional advice. Again, US citizens and green card holders, please [don't follow the recommendations](https://thunfinancial.com/home/american-expat-financial-advice-research-articles/why-americans-should-never-ever-own-shares-in-a-non-us-incorporated-mutual-fund/) in my post, this post is directed to **non-US** persons.
+Remember:  I'm not a financial advisor, and invite you to do more research or seek professional advice. Again, US citizens / green card holders, [don't follow my recommendations](https://thunfinancial.com/home/american-expat-financial-advice-research-articles/why-americans-should-never-ever-own-shares-in-a-non-us-incorporated-mutual-fund/). This post is directed to **non-US** persons.
 
 ## Before starting: make sure to have an emergency fund
 
@@ -18,7 +18,7 @@ Do you have enough in your bank account for the next 6 months? This is one of th
 
 I split my emergency fund between a foreign bank account and a taiwanese one: 
 
-- [**Taipei Fubon Bank**](https://www.fubon.com/banking/personal/): It has a decent English interface (and a new English app they've released in 2025). By experience, customer service at any branch in the city is pretty good. They're also known for being the cheapest bank to send money abroad.
+- [**Taipei Fubon Bank**](https://ebank.taipeifubon.com.tw/B2C/common/Index.faces): It has a decent English interface (and a new English app they've released in 2025). By experience, customer service at any branch in the city is pretty good. They're also known for being the cheapest bank to send money abroad.
 - [**Revolut**](https://revolut.com/referral/ericb1ef): I am often abroad and the flexibility it gives you when you travel any country is great. 
 
 The downside of both is that you won't get much interest on them. But the goal is to have access to cash at time you will expect the least, and it will help you and won't hurt your investment. Your home country might give you some better interest rate accounts with saving accounts, but using your debit/credit card could involve some fees in the long term.
